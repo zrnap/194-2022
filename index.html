@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <title>testy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <h1>194/2022 Sb.</h1>
+
+    <section class="controls">
+      <div class="field">
+        <label for="mode">Režim:</label>
+        <select id="mode">
+          <option value="learn">Učební režim</option>
+          <option value="exam">Zkouškový režim</option>
+          <option value="marathon">Maraton (všechny postupně)</option>
+</select>
+
+      </div>
+
+      <div class="field">
+        <label for="questionCount">Počet otázek (pro zkoušku):</label>
+        <input id="questionCount" type="number" min="1" value="10">
+      </div>
+
+      <button id="startBtn">Start</button>
+    </section>
+
+    <section id="quiz" class="quiz hidden">
+      <div id="progress" class="progress"></div>
+      <h2 id="questionText"></h2>
+      <div id="answers"></div>
+      <div class="actions">
+        <button id="checkBtn">Potvrdit odpověď</button>
+        <button id="nextBtn" class="hidden">Další otázka</button>
+        <button id="restartBtn" class="hidden">Znovu</button>
+      </div>
+      <div id="feedback" class="feedback"></div>
+    </section>
+
+    <section id="loading" class="loading">
+      Načítám otázky...
+    </section>
+
+    <section id="error" class="error hidden"></section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
